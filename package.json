@@ -1,0 +1,14 @@
+{
+  "name": "nodeproject",
+  "version": "1.0.0",
+  "description": "Holaaaa",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Lenin Muñoz",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
